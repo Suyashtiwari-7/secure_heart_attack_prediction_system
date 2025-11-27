@@ -1,4 +1,4 @@
-# Secure Heart Attack Prediction System
+# ⚕️Secure Heart Attack Prediction System🫀
 
 **Overview**
 This project implements a secure system to predict heart attack risk using gradient boosting models (XGBoost, LightGBM, CatBoost). It includes:
